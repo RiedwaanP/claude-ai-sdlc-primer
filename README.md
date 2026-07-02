@@ -15,7 +15,7 @@ A clone-and-populate foundation for running a full SDLC (spec → plan → tasks
 | `standards/` | Engineering, testing, security, and design standards agents must follow. |
 | `observability/` | OTel telemetry config + cost policy (budgets, routing tiers, escalation). |
 | `stacks/` | Stack packs: web-app, api-service, mobile-app. Pick one, fill the blanks. |
-| `pipeline/` | SDLC playbook (phase gates) + CI example. |
+|  `pipeline/` | SDLC playbook (phase gates), source-control & deploy-from-GitHub strategy, CI example. |
 
 ## Quick start (new project)
 
