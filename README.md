@@ -1,4 +1,4 @@
-# AI Architecture Primer — Reusable AI-Driven SDLC Template
+# Claud AI SDLC Primer — Reusable AI-Driven SDLC Template
 
 A clone-and-populate foundation for running a full SDLC (spec → plan → tasks → implement → review → deploy) with Claude Code agents, cost-optimized model routing, and hard guardrails for maintainable output.
 
